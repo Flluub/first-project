@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde9b8"/>
+      <stop offset="0.45" stop-color="#f7c873"/>
+      <stop offset="1" stop-color="#c98d4e"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fffbe8"/>
+      <stop offset="0.6" stop-color="#ffe9a8"/>
+      <stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#f5efe2" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f5efe2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d5a3a"/>
+      <stop offset="1" stop-color="#22331f"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#fff3c4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff3c4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1200" height="800" fill="url(#sky)"/>
+
+  <!-- Sun -->
+  <circle cx="760" cy="150" r="200" fill="url(#sun)"/>
+  <circle cx="760" cy="150" r="55" fill="#fff8dc"/>
+
+  <!-- Distant far tree line (hazy) -->
+  <g fill="#a9906a" opacity="0.55">
+    <path d="M0 470 L40 380 L80 470 Z"/>
+    <path d="M60 470 L110 350 L160 470 Z"/>
+    <path d="M140 470 L185 395 L230 470 Z"/>
+    <path d="M210 470 L270 330 L330 470 Z"/>
+    <path d="M310 470 L360 385 L410 470 Z"/>
+    <path d="M390 470 L445 345 L500 470 Z"/>
+    <path d="M480 470 L530 390 L580 470 Z"/>
+    <path d="M560 470 L620 340 L680 470 Z"/>
+    <path d="M660 470 L705 395 L750 470 Z"/>
+    <path d="M730 470 L790 350 L850 470 Z"/>
+    <path d="M830 470 L880 390 L930 470 Z"/>
+    <path d="M910 470 L970 345 L1030 470 Z"/>
+    <path d="M1010 470 L1060 395 L1110 470 Z"/>
+    <path d="M1090 470 L1145 360 L1200 470 Z"/>
+    <rect x="0" y="460" width="1200" height="340" />
+  </g>
+
+  <!-- Mist band -->
+  <rect x="0" y="380" width="1200" height="180" fill="url(#mist)"/>
+
+  <!-- Mid tree line -->
+  <g fill="#4c6b45" opacity="0.9">
+    <path d="M-20 560 L30 400 L80 560 Z"/>
+    <path d="M20 560 L85 380 L150 560 Z"/>
+    <path d="M120 560 L175 420 L230 560 Z"/>
+    <path d="M200 560 L270 370 L340 560 Z"/>
+    <path d="M310 560 L370 415 L430 560 Z"/>
+    <path d="M400 560 L470 380 L540 560 Z"/>
+    <path d="M510 560 L565 430 L620 560 Z"/>
+    <path d="M590 560 L660 375 L730 560 Z"/>
+    <path d="M700 560 L755 425 L810 560 Z"/>
+    <path d="M780 560 L850 385 L920 560 Z"/>
+    <path d="M890 560 L945 430 L1000 560 Z"/>
+    <path d="M970 560 L1040 375 L1110 560 Z"/>
+    <path d="M1080 560 L1140 405 L1200 560 Z"/>
+    <rect x="0" y="550" width="1200" height="250"/>
+  </g>
+
+  <!-- Sun rays -->
+  <g>
+    <polygon points="740,160 770,160 560,800 430,800" fill="url(#ray)"/>
+    <polygon points="790,160 820,160 940,800 830,800" fill="url(#ray)"/>
+    <polygon points="700,170 720,170 260,800 160,800" fill="url(#ray)" opacity="0.6"/>
+  </g>
+
+  <!-- Foreground trees: dark silhouettes with trunks -->
+  <g fill="#1e2f1c">
+    <!-- Tree 1 -->
+    <rect x="138" y="520" width="24" height="280"/>
+    <path d="M150 60 L40 300 L95 290 L20 470 L90 455 L30 620 L270 620 L210 455 L280 470 L205 290 L260 300 Z"/>
+    <!-- Tree 2 -->
+    <rect x="408" y="500" width="20" height="300"/>
+    <path d="M418 110 L320 330 L365 322 L300 480 L360 468 L310 600 L526 600 L476 468 L536 480 L471 322 L516 330 Z"/>
+    <!-- Tree 3 -->
+    <rect x="630" y="540" width="22" height="260"/>
+    <path d="M641 180 L560 360 L600 352 L545 490 L598 480 L555 620 L727 620 L684 480 L737 490 L682 352 L722 360 Z"/>
+    <!-- Tree 4 -->
+    <rect x="872" y="510" width="26" height="290"/>
+    <path d="M885 70 L790 280 L840 272 L770 440 L835 428 L780 590 L990 590 L935 428 L1000 440 L930 272 L980 280 Z"/>
+    <!-- Tree 5 (right edge) -->
+    <rect x="1108" y="530" width="24" height="270"/>
+    <path d="M1120 150 L1040 330 L1082 322 L1025 470 L1078 460 L1035 610 L1205 610 L1162 460 L1215 470 L1158 322 L1200 330 Z"/>
+  </g>
+
+  <!-- Ground -->
+  <path d="M0 720 Q300 690 600 715 T1200 710 L1200 800 L0 800 Z" fill="url(#ground)"/>
+
+  <!-- Path through the forest -->
+  <path d="M540 800 Q600 740 660 720 Q720 705 800 700 L820 715 Q730 725 690 745 Q640 770 620 800 Z" fill="#c9b18a" opacity="0.85"/>
+
+  <!-- Grass tufts -->
+  <g stroke="#2c4526" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M120 760 q4 -18 2 -24 M128 760 q6 -14 12 -20 M114 762 q-6 -12 -14 -16"/>
+    <path d="M350 745 q4 -18 2 -24 M358 745 q6 -14 12 -20"/>
+    <path d="M950 740 q4 -18 2 -24 M958 740 q6 -14 12 -20 M944 742 q-6 -12 -14 -16"/>
+    <path d="M1090 765 q4 -18 2 -24 M1098 765 q6 -14 12 -20"/>
+    <path d="M240 780 q4 -18 2 -24 M248 780 q6 -14 12 -20"/>
+  </g>
+
+  <!-- Birds -->
+  <g stroke="#5b4a33" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M520 120 q10 -10 20 0 q10 -10 20 0"/>
+    <path d="M580 95 q8 -8 16 0 q8 -8 16 0"/>
+  </g>
+</svg>
